@@ -21,7 +21,7 @@ Open **Settings** in the app and tap **Restore Purchases**, signed in to the App
 
 ### What does the Full Version add?
 
-Every preset, the map, Wander and Shape, and the Studio, where you can change, save, import and share presets. It's a single one-time purchase. The twelve free soundscapes stay free.
+Every preset, the map, Wander and Shape, and the Studio, where you can change, save, import and share presets. It's a single one-time purchase. The six free soundscapes stay free.
 
 ### Can I get a refund?
 

@@ -4,11 +4,11 @@ eyebrow: Free and Full Version
 
 ## What's free, and what the Full Version adds
 
-The twelve free soundscapes are free for good, with no time limit. The Full Version is a single one-time purchase, with no subscription, and it unlocks everything else in the app.
+Six soundscapes are free for good, with no time limit. The Full Version is a single one-time purchase, with no subscription, and it unlocks everything else in the app.
 
 | Free | Full Version |
 |---|---|
-| Twelve soundscapes, one from each family | All 49 presets |
+| Six soundscapes, from six of the twelve families | All 49 presets, in all twelve families |
 | Play for as long as you like | The map of every preset |
 | Background playback, with the screen locked | Wander, a journey between presets that never ends |
 | The sleep timer | Shape, to change how any preset sounds |
@@ -17,7 +17,12 @@ The twelve free soundscapes are free for good, with no time limit. The Full Vers
 
 ### All 49 presets
 
-Each of the twelve families has between three and seven presets, and one of each is free. The Full Version opens the other 37: more versions of the pads, bells, bowls and choirs, more slow beats, and more rain, sea, forest and weather, with or without music.
+The free six are Still Water, Glass Garden, Deep Breath, Morning Light, Evening Bowls and Cloud Choir, one preset from each. The Full Version opens the other 43:
+
+- More versions of those six: other pads, bells, bowls and choirs.
+- Night Drift, for the small hours.
+- Slow Groove, with unhurried beats.
+- Rain Garden, Open Water, Elements and Forest: synthesized rain, sea, whale song, birds, weather and night woods, with or without music.
 
 ### The map
 
@@ -31,13 +36,24 @@ Turn on Wander and the music drifts slowly from one preset to the next on its ow
 
 Every preset has a handful of large controls, such as Warmth, Air, Motion, Density and Melody. Move them to make the music brighter or darker, busier or sparser, closer or more spacious, while it plays.
 
-### The Studio
+### The Studio: build your own presets
 
-The Studio is the synthesizer behind every preset. Open any preset and change its harmony, tempo, instruments, effects and movement.
+The Studio is the synthesizer behind every preset. Open any preset and change it, or start from one and end up somewhere new, then save the result as a preset of your own.
 
-- 125 built-in sounds across the instruments, from pads and choirs to bells, keys, strings and drum kits.
-- Several ways to work on the same preset: a rack of channels, a matrix, orbs, an XY pad and more.
-- Everything you change is heard straight away, with undo.
+<div class="shots">
+<img src="studio/1-rack.jpg" alt="The Studio's rack of channels" loading="lazy">
+<img src="studio/2-matrix.jpg" alt="The matrix view, showing how chords follow each other" loading="lazy">
+<img src="studio/3-orbs.jpg" alt="The orbs view, with one orb for each large control" loading="lazy">
+<img src="studio/4-xy.jpg" alt="The XY view, with two pads to drag" loading="lazy">
+<img src="studio/5-pond.jpg" alt="The pond view, where you tap the water to change the sound" loading="lazy">
+</div>
+
+- **Rack:** every channel of the preset, such as a drone, a pad, a choir and a piano. Choose each one's sound from 125 built-in sounds, from pads and choirs to bells, keys, strings and drum kits, and set its level, effects and movement.
+- **Matrix:** how the music moves. Set which chords follow which, what modulates what, how much of each channel goes to the reverb and echo, and what the large controls do.
+- **Orbs, XY and Pond:** playful ways to steer the same preset. Drag an orb, move a point across a pad, or tap the water.
+- **Harmony and tempo:** change the key, the scale and how fast the music moves.
+
+Everything you change is heard straight away, and there is undo and redo.
 
 ### Save, share and import
 

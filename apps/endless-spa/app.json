@@ -1,7 +1,7 @@
 {
   "name": "Endless Spa",
   "tagline": "Calm music that is composed as you listen, and never repeats.",
-  "summary": "Endless Spa is a synthesizer that writes slow, spacious music while it plays. Nothing is a recording or a loop: every note, chord and wave is made on your iPhone or iPad, so a piece can play all night without coming round again. Twelve soundscapes are free for as long as you like. A single one-time purchase, the Full Version, adds the rest of the presets and a studio for making your own.",
+  "summary": "Endless Spa is a synthesizer that writes slow, spacious music while it plays. Nothing is a recording or a loop: every note, chord and wave is made on your iPhone or iPad, so a piece can play all night without coming round again. Six soundscapes are free for as long as you like. A single one-time purchase, the Full Version, adds the rest of the presets and the Studio, where you can build your own.",
   "accent": "#2f7f78",
   "accentDark": "#9fd3c7",
   "status": "coming-soon",
@@ -24,7 +24,7 @@
   "steps": [
     {
       "title": "Pick a soundscape",
-      "body": "Choose from twelve families: slow pads, bells, bowls and voices, unhurried beats, and synthesized rain, sea, birds and night woods."
+      "body": "Six are free: slow pads, bells, bowls and voices in very large spaces. The Full Version adds unhurried beats and synthesized rain, sea, birds and night woods."
     },
     {
       "title": "Press Play",
@@ -46,8 +46,8 @@
       "body": "The music is generated note by note on your device. There are no recordings or samples, so nothing repeats and nothing needs downloading."
     },
     {
-      "title": "Twelve soundscapes, free",
-      "body": "One from each family, free for as long as you like, with background playback and the sleep timer."
+      "title": "Six soundscapes, free",
+      "body": "Still Water, Glass Garden, Deep Breath, Morning Light, Evening Bowls and Cloud Choir, free for as long as you like, with background playback and the sleep timer."
     },
     {
       "title": "49 presets and the map",
@@ -58,8 +58,8 @@
       "body": "Wander drifts slowly from one preset to the next on its own. Shape makes any preset brighter, deeper, busier or more spacious. With the Full Version."
     },
     {
-      "title": "The Studio",
-      "body": "Open any preset and change its harmony, tempo, instruments, effects and movement, with 125 built-in sounds. Save your own presets and share or import them. With the Full Version."
+      "title": "Build your own presets",
+      "body": "The Studio is the synthesizer behind every preset. Change harmony, tempo, instruments, effects and movement, with 125 built-in sounds, then save what you make and share it. With the Full Version."
     },
     {
       "title": "No account, no subscription",
@@ -68,7 +68,7 @@
   ],
   "source": {
     "repo": "tunedecho/EndlessSpa",
-    "syncedCommit": "c2238221dc9e5c253b268fcc75c89fd842a5a36a",
+    "syncedCommit": "0643a88049f1768d5b4f284854b5a08ef93e89e2",
     "syncedAt": "2026-12-07",
     "version": "1.0.0"
   }
