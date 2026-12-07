@@ -12,7 +12,7 @@ Endless Spa is made by Tuned Echo Systems LLC. In short: the app collects nothin
 
 **What the app saves.** Your settings, favourites and the presets and sounds you make are stored on your device. Like other app data, they can be included in your iCloud or computer backup. Deleting the app deletes them.
 
-**Purchases and the trial.** Listening, Studio and the free 7-day trial are handled by Apple. The app asks the App Store what your Apple Account has bought and when the trial started. Tuned Echo Systems never sees your payment details, and Apple's [privacy policy](https://www.apple.com/legal/privacy/) covers the purchase.
+**Purchases.** The Full Version is a one-time in-app purchase handled by Apple. The app asks the App Store whether your Apple Account has bought it. Tuned Echo Systems never sees your payment details, and Apple's [privacy policy](https://www.apple.com/legal/privacy/) covers the purchase.
 
 **Sharing presets.** A preset leaves your device only when you choose to share it. The app hands a file or text to the iOS share sheet and you decide where it goes. Wherever you send it, that app's or service's privacy policy covers it.
 
