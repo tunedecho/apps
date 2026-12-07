@@ -1,0 +1,37 @@
+{
+  "name": "Endless Spa",
+  "tagline": "Calm music that is composed as you listen, and never repeats.",
+  "summary": "Endless Spa is a synthesizer that writes slow, spacious music while it plays. Nothing is a recording or a loop: every note, chord and wave is made on your iPhone or iPad, so a piece can play all night without coming round again. Twelve soundscapes are free for as long as you like. One-time purchases add the rest of the presets and a studio for making your own.",
+  "accent": "#2f7f78",
+  "accentDark": "#9fd3c7",
+  "status": "coming-soon",
+  "statusLabel": "Coming soon to the App Store",
+  "platforms": ["iPhone", "iPad"],
+  "requires": "iOS 17 or later",
+  "stores": ["apple"],
+  "links": { "appStore": null, "testFlight": null },
+  "supportEmail": "apps@tunedecho.com",
+  "privacy": "custom",
+  "stepsHeading": "Press play and leave it",
+  "steps": [
+    { "title": "Pick a soundscape", "body": "Choose from twelve families: slow pads, bells, bowls and voices, unhurried beats, and synthesized rain, sea, birds and night woods." },
+    { "title": "Press Play", "body": "The music starts composing itself. It keeps going with the screen locked or while you use other apps." },
+    { "title": "Set the sleep timer", "body": "Have the music fade out after a while, or let it run all night." },
+    { "title": "Make it yours", "body": "Travel between presets on the map, shape the sound with a few large controls, or open the Studio and change everything." }
+  ],
+  "featuresHeading": "What it does",
+  "features": [
+    { "title": "Never a loop", "body": "The music is generated note by note on your device. There are no recordings or samples, so nothing repeats and nothing needs downloading." },
+    { "title": "Twelve soundscapes, free", "body": "One from each family, free for as long as you like, with background playback and the sleep timer." },
+    { "title": "49 presets and the map", "body": "Listening unlocks every preset and lays them out on a map by character, so you can move from one to another." },
+    { "title": "Wander and Shape", "body": "Wander drifts slowly from one preset to the next on its own. Shape makes any preset brighter, deeper, busier or more spacious. With Listening." },
+    { "title": "The Studio", "body": "Open any preset and change its harmony, tempo, instruments, effects and movement, with 125 built-in sounds. Save your own presets and share or import them. With Studio." },
+    { "title": "No account, no subscription", "body": "It works offline, collects no data and has no ads. A free 7-day trial unlocks everything and charges nothing when it ends. Purchases are one-time." }
+  ],
+  "source": {
+    "repo": "tunedecho/EndlessSpa",
+    "syncedCommit": "e2aed475750cecb7b2b5b05c68939a9e6798ef35",
+    "syncedAt": "2026-12-07",
+    "version": "1.0.0"
+  }
+}
