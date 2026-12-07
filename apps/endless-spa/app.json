@@ -4,8 +4,7 @@
   "summary": "Endless Spa is a synthesizer that writes slow, spacious music while it plays. Nothing is a recording or a loop: every note, chord and wave is made on your iPhone or iPad, so a piece can play all night without coming round again. Six soundscapes are free for as long as you like. A single one-time purchase, the Full Version, adds the rest of the presets and the Studio, where you can build your own.",
   "accent": "#2f7f78",
   "accentDark": "#9fd3c7",
-  "status": "coming-soon",
-  "statusLabel": "Coming soon to the App Store",
+  "status": "available",
   "platforms": [
     "iPhone",
     "iPad"
@@ -15,7 +14,7 @@
     "apple"
   ],
   "links": {
-    "appStore": null,
+    "appStore": "https://apps.apple.com/app/id6824495221",
     "testFlight": null
   },
   "supportEmail": "apps@tunedecho.com",
@@ -68,7 +67,7 @@
   ],
   "source": {
     "repo": "tunedecho/EndlessSpa",
-    "syncedCommit": "0643a88049f1768d5b4f284854b5a08ef93e89e2",
+    "syncedCommit": "ac9d509846cd7590025359530f820c6094ecd8a5",
     "syncedAt": "2026-12-07",
     "version": "1.0.0"
   }
